@@ -16,3 +16,7 @@ Learn Git:
 Learn Object Oriented Programming:
 
 [![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/7611df48-2ace-444b-8a41-c47e4d08a851)](https://www.boot.dev/certificates/7611df48-2ace-444b-8a41-c47e4d08a851)
+
+Learn Git 2:
+
+[![Boot.dev Learn Git 2 certificate](https://api.boot.dev/v1/static/certificate/914eea36-0ec7-499a-a4dd-027904a6de5c)](https://www.boot.dev/certificates/914eea36-0ec7-499a-a4dd-027904a6de5c)
