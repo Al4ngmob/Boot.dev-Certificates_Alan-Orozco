@@ -20,3 +20,7 @@ Learn Object Oriented Programming:
 Learn Git 2:
 
 [![Boot.dev Learn Git 2 certificate](https://api.boot.dev/v1/static/certificate/914eea36-0ec7-499a-a4dd-027904a6de5c)](https://www.boot.dev/certificates/914eea36-0ec7-499a-a4dd-027904a6de5c)
+
+Learn Pandas:
+
+[![Boot.dev Learn Pandas certificate](https://api.boot.dev/v1/static/certificate/301aeff2-eb20-47f2-9305-4b1c31f990bc)](https://www.boot.dev/certificates/301aeff2-eb20-47f2-9305-4b1c31f990bc)
